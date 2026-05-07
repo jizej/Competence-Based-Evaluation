@@ -1,0 +1,14 @@
+{
+  "model": "claude-opus-4-7",
+  "display_name": "claude-opus-4-7",
+  "provider": "anthropic",
+  "api_key_env": "ANTHROPIC_API_KEY",
+  "system_prompt": "You are a helpful assistant. Answer logical reasoning questions concisely.",
+  "user_prompt_template": "{question}",
+  "cot": false,
+  "max_tokens": 4096,
+  "datasets": {
+    "org": "./data/datasets/original_questions_pos_minN4_maxN2048_shufnames.jsonl",
+    "eqv": "./data/datasets/equivalent_questions_pos_minN4_maxN2048_shufnames.jsonl"
+  }
+}

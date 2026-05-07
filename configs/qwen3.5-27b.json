@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3.5-27B",
+  "display_name": "qwen3.5-27b",
+  "base_url": "http://localhost:8001/v1",
+  "api_key": "EMPTY",
+  "api_key_env": "VLLM_API_KEY",
+  "system_prompt": "You are a helpful assistant. Answer logical reasoning questions concisely.",
+  "user_prompt_template": "{question}",
+  "user_prompt_suffix": "",
+  "cot": false,
+  "max_tokens": 20,
+  "max_parallel": 10,
+  "extra_body": {
+    "chat_template_kwargs": {"enable_thinking": false}
+  },
+  "datasets": {
+    "org": "./data/datasets/original_questions_base2_maxExp11_minExp2.jsonl",
+    "eqv": "./data/datasets/equivalent_questions_base2_maxExp11_minExp2.jsonl"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "gpt-5-mini",
+  "display_name": "gpt-5-mini-medium",
+  "base_url": "https://api.openai.com/v1",
+  "api_key_env": "OPENAI_API_KEY",
+  "system_prompt": "You are a helpful assistant. Answer logical reasoning questions concisely.",
+  "user_prompt_template": "{question}",
+  "cot": false,
+  "max_tokens": 4096,
+  "max_parallel": 10,
+  "extra_body": {
+    "reasoning_effort": "medium"
+  },
+  "datasets": {
+    "org": "./data/datasets/original_questions_pos_minN4_maxN2048_shufnames.jsonl",
+    "eqv": "./data/datasets/equivalent_questions_pos_minN4_maxN2048_shufnames.jsonl"
+  }
+}

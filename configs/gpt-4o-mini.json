@@ -1,0 +1,15 @@
+{
+  "model": "gpt-4o-mini",
+  "display_name": "gpt-4o-mini",
+  "base_url": "https://api.openai.com/v1",
+  "api_key_env": "OPENAI_API_KEY",
+  "system_prompt": "You are a helpful assistant. Answer logical reasoning questions concisely.",
+  "user_prompt_template": "{question}",
+  "cot": false,
+  "max_tokens": 20,
+  "max_parallel": 10,
+  "datasets": {
+    "org": "./data/datasets/original_questions_pos_minN4_maxN2048_shufnames.jsonl",
+    "eqv": "./data/datasets/equivalent_questions_pos_minN4_maxN2048_shufnames.jsonl"
+  }
+}

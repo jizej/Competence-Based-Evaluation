@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen3.5-9B-Instruct",
+  "display_name": "qwen3.5-9b-cot",
+  "base_url": "https://REPLACE-ME.ngrok-free.app/v1",
+  "api_key": "EMPTY",
+  "api_key_env": "VLLM_API_KEY",
+  "system_prompt": "You are a helpful assistant. Reason step by step, then end with 'yes' or 'no'.",
+  "user_prompt_template": "{question}",
+  "cot": true,
+  "max_tokens": 4096,
+  "max_parallel": 10,
+  "extra_body": {
+    "chat_template_kwargs": {"enable_thinking": true}
+  },
+  "datasets": {
+    "org": "./data/datasets/original_questions_base2_maxExp11_minExp2.jsonl",
+    "eqv": "./data/datasets/equivalent_questions_base2_maxExp11_minExp2.jsonl"
+  }
+}
